@@ -1,8 +1,8 @@
-# Product
+# scalidraw
 
 ## Purpose and users
 
-Diagram Canvas is an offline, single-page tool for developers preparing system design and low-level design (LLD) diagrams. It supports quick sketches of classes, components, and their relationships.
+scalidraw is an offline, single-page tool for developers preparing system design and low-level design (LLD) diagrams. It supports quick sketches of classes, components, and their relationships.
 
 ## In scope
 
