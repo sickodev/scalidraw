@@ -1,6 +1,6 @@
-# Diagram Canvas
+# scalidraw
 
-Diagram Canvas is an offline browser tool for developers preparing system design and low-level design (LLD) diagrams. The planned editor lets contributors create boxes, labeled arrows, and text, then export diagrams as PNG or JSON.
+scalidraw is an offline browser tool for developers preparing system design and low-level design (LLD) diagrams. The editor lets contributors create boxes, labeled arrows, and text, then export diagrams as PNG or JSON.
 
 ## Project setup
 
